@@ -31,7 +31,6 @@ I come from a pharmacy background and am expanding my analytical capabilities to
 Building practical analytical skills and an independent project portfolio to pursue entry-level Data Analyst and Business Intelligence opportunities.
 
 ### Connect With Me
-- LinkedIn: Coming soon
 - Portfolio Website: Coming soon
 
 ---
