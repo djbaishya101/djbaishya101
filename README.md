@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Dibyajyoti Baishya
 
-<!--
-**djbaishya101/djbaishya101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Business Intelligence & Data Analytics
 
-Here are some ideas to get you started:
+I'm currently developing practical data analytics skills, with an interest in transforming raw data into meaningful insights and supporting data-driven business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I come from a pharmacy background and am expanding my analytical capabilities to explore opportunities across different industries.
+
+### Currently Learning
+- Microsoft Excel
+- SQL (PostgreSQL)
+- Power BI
+- Python
+- Statistics and Data Visualization
+
+### Areas of Interest
+- Data Analytics
+- Business Intelligence
+- Business Performance Analysis
+- Data Visualization
+- Data Cleaning and Transformation
+- Exploratory Data Analysis
+
+### Portfolio Projects (Coming Soon)
+- Sales & Business Performance Analysis — Excel
+- Customer & Business Operations Analysis — SQL
+- Business Intelligence Dashboard — Power BI
+- Exploratory Data Analysis — Python
+
+### Career Goal
+Building practical analytical skills and an independent project portfolio to pursue entry-level Data Analyst and Business Intelligence opportunities.
+
+### Connect With Me
+- LinkedIn: Coming soon
+- Portfolio Website: Coming soon
+
+---
+
+*Learning continuously. Growing through data.*
